@@ -1,5 +1,5 @@
 # THANOS — EURUSD M5 (auto/15m)
-Dernière bougie: 2026-12-19 07:40:00  O=1.06668  H=1.06672  L=1.06667  C=1.06667
+Dernière bougie: 2026-12-19 13:35:00  O=1.06706  H=1.06708  L=1.06706  C=1.06708
 Source active: twelvedata_repo
 
 - Aucun signal sur la dernière bougie.
