@@ -1,11 +1,11 @@
 {
-  "datetime": "2026-12-26 23:55:00",
-  "open": 1.07226,
-  "high": 1.07229,
-  "low": 1.07225,
-  "close": 1.07225,
-  "rollH20": 1.07428,
-  "rollL20": 1.07117,
+  "datetime": "2026-12-27 04:20:00",
+  "open": 1.07255,
+  "high": 1.07259,
+  "low": 1.07253,
+  "close": 1.07254,
+  "rollH20": 1.07414,
+  "rollL20": 1.07132,
   "up2": false,
   "dn2": false,
   "source": "twelvedata_repo"
